@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**Embedded firmware, PCB design and IoT product development**
+**Electronics engineering and product development company specialising in embedded systems, firmware, PCB, RF and connected products.**
 
 We help companies turn connected product ideas into reliable hardware, production-ready firmware and manufacturable PCB designs.
 
