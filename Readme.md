@@ -14,22 +14,68 @@ We help companies turn connected product ideas into reliable hardware, productio
 
 ---
 
-## Embedded electronics engineering for real products
+## Core expertise
 
-**A Blue Thing In The Cloud** is an electronics engineering company based in Valencia, Spain, focused on **embedded firmware development**, **PCB design**, **IoT connectivity** and **turnkey electronic product development**.
+**A Blue Thing In The Cloud (ABTC)** is an electronic product design and embedded firmware engineering company based in Valencia, Spain. We help OEMs and system integrators take connected devices from feasibility studies and first prototypes through production and field deployment.
 
-We work with companies that need reliable engineering support for connected devices, wireless products, industrial electronics, low-power systems, sensor nodes, BLE devices, Wi-Fi devices, UWB products and custom embedded systems.
+- **Embedded firmware development** — We write C and C++ for Zephyr RTOS, nRF Connect SDK, FreeRTOS and bare-metal systems. We bring up custom boards, develop device drivers and maintain firmware across hardware revisions.
+- **PCB design and RF engineering** — We design multilayer and HDI boards, route controlled-impedance signals and verify radio performance on prototypes.
+- **Low-power IoT and wireless product design** — We build Bluetooth Low Energy (BLE), Wi-Fi, Matter and Thread devices around Nordic Semiconductor and STM32 microcontrollers. We measure current during sleep, sensing and radio activity to estimate battery life.
+- **Embedded security and firmware quality** — We audit source code, implement secure boot and test firmware updates and recovery on the target hardware.
+- **Electronic product industrialisation** — We prepare manufacturing files, programming procedures and end-of-line tests with your production partner.
+- **UWB real-time location systems (RTLS)** — We develop tags, anchors and ranging firmware for tracking people, animals and assets. We also install and commission complete industrial UWB systems.
 
-Our core expertise includes:
+> When Technology Becomes Art
 
-- **Embedded firmware development** in C and C++.
-- **PCB design** for real, manufacturable electronic products.
-- **IoT device development** from concept to production.
-- **Bluetooth Low Energy**, **Wi-Fi**, **Thread**, **Matter**, **MQTT**, **TCP/UDP**, **UWB** and custom wireless protocols.
-- **Nordic Semiconductor**, **STMicroelectronics**, **STM32**, **STM32WB**, **nRF52**, **nRF53**, **nRF70 / nRF7002**, **Zephyr RTOS**, **FreeRTOS** and bare-metal firmware.
-- Hardware and firmware architecture for prototypes, MVPs and production-ready devices.
+---
 
-> When technology becomes art.
+## [Electronics and embedded engineering services](https://abluethinginthecloud.com/services/)
+
+| Engineering area | Specialist services |
+|---|---|
+| [Electronic product development](https://abluethinginthecloud.com/electronics-engineering/) | [Electronic prototyping and board bring-up](https://abluethinginthecloud.com/services/electronic-prototyping/) · [Industrial electronics](https://abluethinginthecloud.com/services/industrial-electronics-design/) · [Home automation](https://abluethinginthecloud.com/services/home-automation-development/) · [Wearable device design](https://abluethinginthecloud.com/services/wearable-device-design/) |
+| [PCB design and RF layout](https://abluethinginthecloud.com/services/pcb-design/) | [RF PCB design for BLE, Wi-Fi and UWB](https://abluethinginthecloud.com/services/rf-pcb-design/) · [PCB design review before fabrication](https://abluethinginthecloud.com/services/pcb-design-review/) · [Custom wireless modules](https://abluethinginthecloud.com/services/wireless-module-design/) |
+| [Product industrialisation](https://abluethinginthecloud.com/electronic-product-industrialisation/) | [Production testing and test firmware](https://abluethinginthecloud.com/services/electronic-production-testing/) · [Embedded firmware testing and validation](https://abluethinginthecloud.com/services/firmware-testing-validation/) |
+| [Embedded firmware development](https://abluethinginthecloud.com/services/firmware-development/) | [Firmware outsourcing for OEMs](https://abluethinginthecloud.com/services/firmware-outsourcing/) · [Firmware rescue](https://abluethinginthecloud.com/services/firmware-rescue/) · [LVGL embedded GUIs](https://abluethinginthecloud.com/services/lvgl-development/) · [Firmware services for Québec manufacturers](https://abluethinginthecloud.com/marches/quebec/) |
+| [Zephyr RTOS development](https://abluethinginthecloud.com/services/zephyr-rtos-development/) | [Nordic firmware integration](https://abluethinginthecloud.com/services/nordic-firmware-development/) · [nRF5 SDK migration to Zephyr and nRF Connect SDK](https://abluethinginthecloud.com/services/nrf5-sdk-zephyr-migration/) · [Device drivers and board bring-up](https://abluethinginthecloud.com/services/embedded-driver-development/) · [Wireless SDK development](https://abluethinginthecloud.com/services/wireless-sdk-development/) |
+| [IoT device development](https://abluethinginthecloud.com/iot-connected-product-engineering/) | [Bluetooth LE firmware and power optimisation](https://abluethinginthecloud.com/services/bluetooth-low-energy-development/) · [Bluetooth Channel Sounding](https://abluethinginthecloud.com/services/bluetooth-channel-sounding/) · [Embedded Wi-Fi](https://abluethinginthecloud.com/services/embedded-wifi-development/) · [Matter over Thread and Wi-Fi](https://abluethinginthecloud.com/services/matter-development/) · [Thread and OpenThread](https://abluethinginthecloud.com/services/thread-development/) · [SparkLink SLE feasibility studies](https://abluethinginthecloud.com/services/sparklink-development/) |
+| [Low-power device design](https://abluethinginthecloud.com/services/low-power-device-design/) | [Low-power wireless design](https://abluethinginthecloud.com/services/low-power-wireless-design/) · [Battery-powered IoT devices](https://abluethinginthecloud.com/services/battery-powered-iot-devices/) |
+| [Firmware audits and embedded code reviews](https://abluethinginthecloud.com/services/firmware-audit/) | [MISRA C and software quality reviews](https://abluethinginthecloud.com/services/embedded-software-quality/) · [EU Cyber Resilience Act (CRA) engineering](https://abluethinginthecloud.com/services/cyber-resilience-act/) |
+| [Embedded security](https://abluethinginthecloud.com/services/embedded-security/) | [Secure boot with MCUboot](https://abluethinginthecloud.com/services/secure-boot/) · [Secure firmware updates and BLE FOTA](https://abluethinginthecloud.com/services/firmware-updates-fota/) · [Hardware wallet development](https://abluethinginthecloud.com/services/hardware-wallet-development/) · [Electronic access control](https://abluethinginthecloud.com/services/access-control-electronics/) |
+| [UWB and RTLS engineering](https://abluethinginthecloud.com/rtls/) | [Custom UWB RTLS for OEMs and integrators](https://abluethinginthecloud.com/services/custom-uwb-rtls/) · [UWB tag and anchor design](https://abluethinginthecloud.com/services/uwb-device-development/) |
+
+## [Industrial UWB tracking systems and installation](https://abluethinginthecloud.com/solutions/)
+
+Our [UWB RTLS installation service](https://abluethinginthecloud.com/services/uwb-rtls-installation/) covers site surveys, anchor placement, tag configuration and on-site commissioning. We map traffic routes and metal structures, select power supplies and sensors for each tag, and integrate location events with your warehouse or plant software.
+
+| Application | What the system tracks |
+|---|---|
+| [Forklift tracking](https://abluethinginthecloud.com/solutions/uwb-forklift-tracking/) | Vehicle routes through aisles and loading areas. |
+| [Warehouse tracking](https://abluethinginthecloud.com/solutions/uwb-warehouse-tracking/) | Pallets and containers from receiving to dispatch. |
+| [Industrial asset tracking](https://abluethinginthecloud.com/solutions/industrial-asset-tracking/) | Work in progress, returnable racks and mobile equipment between production stations. |
+| [Overhead crane positioning](https://abluethinginthecloud.com/solutions/overhead-crane-positioning/) | Trolley position and travel along the crane bridge. |
+| [Tool tracking](https://abluethinginthecloud.com/solutions/industrial-tool-tracking/) | Shared tools across assembly stations, stores and maintenance areas. |
+| [Hospital equipment tracking](https://abluethinginthecloud.com/solutions/hospital-equipment-tracking/) | Wheelchairs, mobile ultrasound units and other equipment by room or ward. |
+
+---
+
+## [Glaz wireless modules](https://github.com/abluethinginthecloud/glaz-modules)
+
+We designed three modules around the Nordic nRF54L15. **Glaz UltraCompact** provides Bluetooth LE. **Glaz Compact** adds dual-band Wi-Fi 6 with the nRF7002. **Glaz BIG** also integrates the Qorvo DW3110 for ultra-wideband (UWB) ranging.
+
+Explore the [Zephyr and nRF Connect SDK examples](https://github.com/abluethinginthecloud/glaz-modules/blob/main/fw/examples/README.md) for secure boot, firmware updates over Bluetooth LE and radio bring-up. To measure the distance between two Glaz BIG modules, run the [UWB initiator](https://github.com/abluethinginthecloud/glaz-modules/blob/main/fw/examples/uwb-initiator/README.md) on one and the [UWB responder](https://github.com/abluethinginthecloud/glaz-modules/blob/main/fw/examples/uwb-responder/README.md) on the other.
+
+## Contributions to Zephyr RTOS
+
+Zephyr merged our [TR230S display controller driver](https://github.com/zephyrproject-rtos/zephyr/blob/main/drivers/display/display_tr230s.c) in [PR #116176](https://github.com/zephyrproject-rtos/zephyr/pull/116176). It uses Zephyr’s MIPI DBI API over four-wire SPI and handles the controller’s WAIT signal during display transfers.
+
+### Glaz and UWB pull requests
+
+| Pull request | What it adds |
+|---|---|
+| [Glaz Compact board support · #128406](https://github.com/zephyrproject-rtos/zephyr/pull/128406) | Board definitions for Bluetooth LE and Wi-Fi 6 applications targeting `glaz_compact/nrf54l15/cpuapp`. |
+| [Qorvo DW3110 driver · #128423](https://github.com/zephyrproject-rtos/zephyr/pull/128423) | UWB frame transmission and reception with 40-bit hardware timestamps for ranging. |
+| [Glaz BIG board support · #128424](https://github.com/zephyrproject-rtos/zephyr/pull/128424) | Board definitions for the nRF54L15, nRF7002 and DW3110 interfaces on `glaz_big/nrf54l15/cpuapp`. |
 
 ---
 
@@ -58,43 +104,6 @@ You can also visit our [YouTube channel](https://www.youtube.com/@abluethinginth
 
 ---
 
-## Services
-
-### Firmware development
-
-We develop embedded firmware **with or without RTOS**, including **FreeRTOS**, **Zephyr RTOS**, **CMSIS-based projects**, vendor SDKs and bare-metal systems.
-
-Typical firmware work includes:
-
-- Firmware architecture and project setup.
-- Driver development.
-- Sensor and actuator integration.
-- BLE, Wi-Fi, MQTT, TCP/IP and UWB connectivity.
-- Low-power firmware design.
-- Bootloaders and firmware update flows.
-- Code review, refactoring and debugging.
-- MISRA-C oriented development for safer embedded systems.
-
-Learn more about our [firmware development services](https://abluethinginthecloud.com/services/firmware-development/).
-
-### PCB design
-
-We design printed circuit boards for connected products, industrial electronics, wireless devices and embedded systems.
-
-Typical hardware work includes:
-
-- Schematic design.
-- PCB layout.
-- Component selection.
-- Design for manufacturability.
-- Prototype bring-up.
-- Hardware debugging.
-- Production support.
-
-Learn more about our [PCB design services](https://abluethinginthecloud.com/services/pcb-design/).
-
----
-
 ## Technologies we often work with
 
 <p align="center">
@@ -103,7 +112,7 @@ Learn more about our [PCB design services](https://abluethinginthecloud.com/serv
   <img src="https://img.shields.io/badge/Zephyr-RTOS-brightgreen?style=flat-square" />
   <img src="https://img.shields.io/badge/FreeRTOS-RTOS-brightgreen?style=flat-square" />
   <img src="https://img.shields.io/badge/STM32-Microcontrollers-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Nordic-nRF52%20%7C%20nRF53%20%7C%20nRF70-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Nordic-nRF52%20%7C%20nRF53%20%7C%20nRF54L15%20%7C%20nRF70-blue?style=flat-square" />
   <img src="https://img.shields.io/badge/BLE-Bluetooth%20Low%20Energy-blue?style=flat-square&logo=bluetooth" />
   <img src="https://img.shields.io/badge/Wi--Fi-IoT-blue?style=flat-square&logo=wifi" />
   <img src="https://img.shields.io/badge/MQTT-IoT-orange?style=flat-square" />
@@ -132,7 +141,7 @@ We are also recognized as **Nordic Semiconductor Design Partners** and **Qorvo U
 
 Are you developing an IoT device, BLE product, Wi-Fi connected system, UWB device, industrial controller or custom electronic product?
 
-Visit [abluethinginthecloud.com](https://abluethinginthecloud.com/) or [contact us](https://abluethinginthecloud.com/contact/) to discuss your project.
+Visit [abluethinginthecloud.com](https://abluethinginthecloud.com/) or [contact us](https://abluethinginthecloud.com/contact-us/) to discuss your project.
 
 ---
 
